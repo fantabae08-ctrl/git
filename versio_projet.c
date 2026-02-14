@@ -19,6 +19,9 @@ int main(){
         }
     }
 
+    moyenne= somme/cpt;
+  printf("la moyenne est : %
+
 
 return 0 ;
 }
