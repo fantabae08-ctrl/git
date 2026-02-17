@@ -1,9 +1,12 @@
 #include<stdio.h>
 int main(){
-    int x,n;
+    int x,n,somme=0,cpt=0;
+     int nb_pair=0;
+    float moy;
     do{
     printf("saisir n entiers:");
     scanf("%d",&n);
+
     }while(n<0);
     for(int i=0;i<n;i++){
         do{
@@ -12,17 +15,26 @@ int main(){
         }while(x>0);
         printf("le nombre que tu as saisi est %d",x);
         scanf("%d",&x);
-        }while(x>0;);
+        }while(x>0);
         if(x%2==0){
-            somme==somme%x;
+            somme==somme+x;
             cpt++;
         }
-    }
-
-    moyenne= somme/cpt;
-  printf("la moyenne est %d\n:);
 
 
-return 0 ;
+    moy= somme/cpt;
+  printf("la moyenne est %d\n",moy);
+
+  if(nb_pair!=0){
+        float moy=(float)somme/nb_pair;
+    printf("moyenne des nombres paires=%.2f\n",(float)moy);
+  }
+
+
+
+
+    return 0 ;
+
+
+
 }
-
